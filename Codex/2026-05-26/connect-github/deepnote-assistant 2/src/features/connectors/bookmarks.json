@@ -1,0 +1,50 @@
+[
+  {
+    "key": "openai",
+    "label": "OpenAI",
+    "url": "https://openai.com",
+    "aliases": ["openai", "OpenAI", "オープンai", "オープンエーアイ"]
+  },
+  {
+    "key": "chatgpt",
+    "label": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "aliases": ["chatgpt", "ChatGPT", "chat gpt", "チャットgpt", "チャットジーピーティー"]
+  },
+  {
+    "key": "google",
+    "label": "Google",
+    "url": "https://google.com",
+    "aliases": ["google", "Google", "グーグル"]
+  },
+  {
+    "key": "github",
+    "label": "GitHub",
+    "url": "https://github.com",
+    "aliases": ["github", "GitHub", "git hub", "ギットハブ"]
+  },
+  {
+    "key": "gmail",
+    "label": "Gmail",
+    "url": "https://mail.google.com",
+    "aliases": ["gmail", "Gmail", "g mail", "ジーメール"]
+  },
+  {
+    "key": "calendar",
+    "label": "Google Calendar",
+    "url": "https://calendar.google.com",
+    "aliases": ["calendar", "Calendar", "google calendar", "Google Calendar", "グーグルカレンダー"]
+  },
+  {
+    "key": "youtube",
+    "label": "YouTube",
+    "url": "https://youtube.com",
+    "aliases": ["youtube", "YouTube", "you tube", "ユーチューブ"]
+  },
+  {
+    "key": "x",
+    "label": "X",
+    "url": "https://x.com",
+    "aliases": ["x", "X", "twitter", "Twitter", "ツイッター"]
+  }
+]
